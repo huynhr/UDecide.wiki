@@ -18,3 +18,7 @@
 |requestMatch|POST|Creates a matched room where two users can pick the places to eat.|
 |decide|POST|Sends an item with choices they neglected|
 
+## Postgres
+https://dbdiagram.io/d/5e78100c4495b02c3b889c10
+
+## Redis
